@@ -1,7 +1,7 @@
 const LS={theme:'sqlmm.theme',read:'sqlmm.read',visits:'sqlmm.visits',settings:'sqlmm.settings',admin:'sqlmm.admin'};
 const state={theme:localStorage.getItem(LS.theme)||'light',read:JSON.parse(localStorage.getItem(LS.read)||'[]'),visits:+(localStorage.getItem(LS.visits)||0),settings:JSON.parse(localStorage.getItem(LS.settings)||'{}'),admin:sessionStorage.getItem(LS.admin)==='1'};
 state.visits++;localStorage.setItem(LS.visits,state.visits);
-if(!state.settings.password)state.settings.password='aungwaihein2008';
+if(!state.settings.password)state.settings.password='aungwaihein2008224';
 const save=()=>{localStorage.setItem(LS.theme,state.theme);localStorage.setItem(LS.read,JSON.stringify(state.read));localStorage.setItem(LS.settings,JSON.stringify(state.settings));};
 const applyTheme=()=>{document.documentElement.setAttribute('data-theme',state.theme);document.getElementById('themeBtn').textContent=state.theme==='dark'?'☀️':'🌙';};
 let SQLModule=null,sqlLoading=null;
