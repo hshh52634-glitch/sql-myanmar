@@ -1,7 +1,7 @@
-const CACHE_NAME = 'sql-myanmar-v2';
+const CACHE_NAME = 'sql-myanmar-v4';
 const ASSETS = [
-  './', './index.html', './manifest.json',
-  'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Padauk:wght@400;700&display=swap',
+  './', './index.html', './style.css', './manifest.json',
+  './data1.js', './data2.js', './data3.js', './app.js',
   'https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.8.0/sql-wasm.js',
   'https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.8.0/sql-wasm.wasm'
 ];
