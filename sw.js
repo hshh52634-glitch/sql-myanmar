@@ -1,7 +1,7 @@
 const CACHE_NAME = 'sql-myanmar-v6';
 const ASSETS = [
   './', './index.html', './style.css', './manifest.json',
-  './data1.js', './data2.js', './data3.js', './app.js',
+  './data1.js', './data2.js', './data3.js', './app.js', './admin-patch.js',
   'https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.8.0/sql-wasm.js',
   'https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.8.0/sql-wasm.wasm'
 ];
