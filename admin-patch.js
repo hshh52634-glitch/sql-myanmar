@@ -1,6 +1,6 @@
 window.renderAdmin = function(){
   if(!state.admin){
-    pageEl.innerHTML=`<h1>⚙️ စီမံခန့်ခွဲမှု</h1><p class="lead">စီမံခန့်ခွဲသူ ဝင်ရောက်ရန် လိုအပ်ပါသည်။</p><div class="card" style="max-width:420px"><div class="field"><label>စကားဝှက်</label><input type="password" class="admin-input" id="adminPass" placeholder="စကားဝှက်"></div><button class="btn primary" id="adminLogin">ဝင်ရောက်ပါ</button><div id="adminMsg" style="margin-top:12px"></div><div class="note" style="margin-top:16px;font-size:12.5px">မူလစကားဝှက် — <code class="inline">admin123</code></div></div>`;
+    pageEl.innerHTML=`<h1>⚙️ စီမံခန့်ခွဲမှု</h1><p class="lead">စီမံခန့်ခွဲသူ ဝင်ရောက်ရန် လိုအပ်ပါသည်။</p><div class="card" style="max-width:420px"><div class="field"><label>စကားဝှက်</label><input type="password" class="admin-input" id="adminPass" placeholder="စကားဝှက်"></div><button class="btn primary" id="adminLogin">ဝင်ရောက်ပါ</button><div id="adminMsg" style="margin-top:12px"></div></div>`;
     document.getElementById('adminLogin').onclick=()=>{
       const v=document.getElementById('adminPass').value;
       if(v===state.settings.password){
@@ -23,7 +23,7 @@ window.renderAdmin = function(){
   <div class="card" style="margin-bottom:18px">
     <h2 style="margin-top:0">ဆိုက် ဆက်တင်များ</h2>
     <div class="field"><label>ဆိုက် ခေါင်းစဉ်</label><input class="admin-input" id="setTitle" value="${esc(state.settings.title||'SQL မြန်မာ')}"></div>
-    <div class="field"><label>ကြေညာချက် (ပင်မစာမျက်နှာတွင် ပြမည်)</label><input class="admin-input" id="setAnnounce" value="${esc(state.settings.announcement||'')}" placeholder="ကြေညာချက် ရေးပါ..."></div>
+    <div class="field"><label>ကြေညာချက်</label><input class="admin-input" id="setAnnounce" value="${esc(state.settings.announcement||'')}" placeholder="ကြေညာချက်..."></div>
     <div class="field"><label>စကားဝှက် အသစ်</label><input class="admin-input" id="setPass" type="password" placeholder="မပြောင်းလိုပါက ဗလာထားပါ"></div>
     <button class="btn primary" id="saveSettings">💾 သိမ်းဆည်းပါ</button>
     <div id="saveMsg" style="margin-top:10px"></div>
