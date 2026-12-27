@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sql-myanmar-v5';
+const CACHE_NAME = 'sql-myanmar-v6';
 const ASSETS = [
   './', './index.html', './style.css', './manifest.json',
   './data1.js', './data2.js', './data3.js', './app.js',
