@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sql-myanmar-v1';
+const CACHE_NAME = 'sql-myanmar-v2';
 const ASSETS = [
   './', './index.html', './manifest.json',
   'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Padauk:wght@400;700&display=swap',
